@@ -39,7 +39,7 @@
         <gravitee-notifier-api.version>2.0.2</gravitee-notifier-api.version>
         <gravitee-node.version>9.23.1</gravitee-node.version>
 
-        <properties-maven-plugin.version>1.4.0</properties-maven-plugin.version>
+        <properties-maven-plugin.version>1.5.0</properties-maven-plugin.version>
 
         <!-- Property used by the publication job in CI-->
         <publish-folder-path>plugins/notifiers</publish-folder-path>
